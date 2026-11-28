@@ -5,9 +5,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>¡Feliz cumpleaños, Josep Maria!</title>
   <meta name="description" content="Una web de cumpleaños para Josep Maria Solias Aris: excavaciones, políticos, furgoneta, dieta y una nieta en camino.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="preload" href="fonts/cinzel.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/lora.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="img/josepmaria.jpg" as="image">
+  <style>
+@font-face{font-family:'Caveat';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/caveat.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Cinzel';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/cinzel.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Cinzel';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/cinzel.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Cinzel';font-style:normal;font-weight:800;font-display:swap;src:url(fonts/cinzel.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Lora';font-style:italic;font-weight:400;font-display:swap;src:url(fonts/lora-italic.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Lora';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/lora.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Lora';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/lora.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Lora';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/lora.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+  </style>
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏺</text></svg>">
   <style>
     :root {
@@ -264,21 +274,12 @@
     .week-dots i { flex: 1; height: 8px; border-radius: 4px; background: #ead9b8; }
     .week-dots i.ok { background: var(--olive); }
     .week-dots i.bad { background: var(--roman); }
-    .gym-q { background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 24px 24px 20px; min-height: 270px; box-shadow: 0 24px 40px -32px rgba(43,32,24,.6); }
-    .gym-q .kind { display: inline-block; font: 700 .72rem "Cinzel", serif; letter-spacing: .1em; background: #f1e4c4; border-radius: 99px; padding: 3px 12px; color: var(--terra-dark); margin-bottom: 8px; }
-    .gym-q h3 { font-size: 1.3rem; margin-bottom: 14px; }
-    .gym-opts { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-    .gopt { font: 600 .95rem "Lora", serif; cursor: pointer; background: #fffaf0; border: 2px solid var(--line); border-radius: 14px; padding: 14px 10px; display: grid; gap: 6px; place-items: center; text-align: center; color: var(--ink); transition: transform .12s, border-color .12s; }
-    .gopt .e { font-size: 2.4rem; line-height: 1; }
-    .gopt:hover:not(:disabled) { border-color: var(--terra); transform: translateY(-3px); }
-    .gopt:disabled { cursor: default; }
-    .gopt.good { border-color: var(--olive); background: #eef3dc; }
-    .gopt.bad { border-color: var(--roman); background: #f8e4de; }
-    .gopt:disabled:not(.good):not(.bad) { opacity: .5; }
-    .gym-msg { margin-top: 14px; font-style: italic; min-height: 3em; }
-    .gym-q.center { text-align: center; display: grid; place-content: center; }
-    .gym-q.center .big { font-size: 3rem; line-height: 1; }
-    .gym-q.center p { max-width: 460px; margin: 6px auto 16px; color: var(--muted); }
+    .gym-screen { position: relative; border-radius: 18px; overflow: hidden; box-shadow: 0 24px 40px -28px rgba(43,32,24,.7); line-height: 0; }
+    #gymCanvas { display: block; width: 100%; height: auto; touch-action: pan-y; cursor: ew-resize; background: #cfe7e8; }
+    .gym-screen .overlay { line-height: 1.5; }
+    .gym-controls { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 14px; }
+    .gym-controls .btn { padding: 16px 10px; font-size: 1.3rem; touch-action: none; }
+    .gym-msg { text-align: center; font-weight: 600; margin-top: 10px; min-height: 3em; color: var(--muted); }
 
     /* ---------- Diana ---------- */
     .baby { max-width: 860px; margin: 0 auto; }
@@ -295,8 +296,11 @@
     .cg small { display: block; font-weight: 700; }
     .cg .cool { height: 5px; width: 70%; margin: 3px auto 0; background: rgba(0,0,0,.1); border-radius: 3px; overflow: hidden; }
     .cg .cool i { display: block; height: 100%; width: 0; background: var(--sea); }
-    .bubble { position: absolute; left: 50%; bottom: 100%; transform: translateX(-50%); width: max-content; max-width: 210px; background: #fff; border-radius: 12px; padding: 6px 10px; font-size: .78rem; font-weight: 600; box-shadow: 0 6px 14px -8px rgba(0,0,0,.5); opacity: 0; transition: opacity .25s; pointer-events: none; z-index: 2; }
-    .bubble.show { opacity: 1; }
+    .dialog { display: grid; gap: 8px; margin-top: 14px; }
+    .dline { display: flex; gap: 10px; align-items: flex-start; background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 8px 12px; font-size: .92rem; font-weight: 600; line-height: 1.35; min-height: 3.4em; }
+    .dline .who { font-size: 1.5rem; line-height: 1; }
+    .dline.flash { animation: dflash .8s ease-out; }
+    @keyframes dflash { from { box-shadow: 0 0 0 3px #f0b94a; transform: scale(1.01); } }
     .diana { text-align: center; position: relative; }
     .diana .baby-face { font-size: clamp(4.4rem, 13vw, 6.4rem); line-height: 1; display: inline-block; animation: wobble 1.6s ease-in-out infinite alternate; }
     .diana.cry .baby-face { animation: shake .25s linear infinite; }
@@ -377,9 +381,6 @@
       .van-side { width: 100%; max-width: 300px; }
       .needs { grid-template-columns: repeat(2, 1fr); }
       .baby-hud { grid-template-columns: 1fr; }
-      .gym-opts { grid-template-columns: 1fr; }
-      .gopt { grid-template-columns: auto 1fr; text-align: left; place-items: center start; padding: 10px 14px; }
-      .gopt .e { font-size: 2rem; }
       .note { padding: 40px 22px 30px; }
       .scene { grid-template-columns: 1fr 1.2fr 1fr; }
     }
@@ -404,7 +405,7 @@
       <div class="latin">FELIX DIES NATALIS</div>
       <h1>¡Feliz cumpleaños, <span>Josep Maria!</span></h1>
       <span class="kicker hand">Moltes felicitats! 🎉</span>
-      <p class="lead">Arqueólogo, exdirector del museo de L'Hospitalet, creador de Kuanum junto a Juana Mari y futuro iaio. Hoy te toca a ti ser el hallazgo del día… y jugar un poco.</p>
+      <p class="lead">Arqueólogo, exdirector del museo de L'Hospitalet, creador de Kuanum junto a Juana Mari y futuro avi. Hoy te toca a ti ser el hallazgo del día… y jugar un poco.</p>
       <div class="chips">
         <span class="chip">⛏️ Arqueología</span><span class="chip">🏛️ Museo</span><span class="chip">🎪 Kuanum</span><span class="chip">🚐 Furgoneta</span><span class="chip">💪 Cachas</span><span class="chip">👶 Diana en camino</span>
       </div>
@@ -424,7 +425,7 @@
             <dt>Dieta</dt><dd>Café, vermuts de inauguración y, desde hace un tiempo, verdura y mucha disciplina.</dd>
             <dt>Peligros</dt><dd>Concejales con discurso de 25 minutos, informes «para ayer» y carpetas voladoras del taller infantil.</dd>
             <dt>Especialidad</dt><dd>Hacer que la historia le interese a todo el mundo, incluidos los políticos (¡sobre todo a ellos!).</dd>
-            <dt>Próxima fase</dt><dd>Iaio. Ya está en el programa. 👶</dd>
+            <dt>Próxima fase</dt><dd>Avi. Ya está en el programa. 👶</dd>
           </dl>
         </article>
       </div>
@@ -527,7 +528,7 @@
         <div class="section-title reveal">
           <span class="num">4</span>
           <h2>Operación «Cachas» 💪</h2>
-          <p>Un día le dijeron que habría que medicarle de por vida por el azúcar. Él se puso serio con la dieta y el ejercicio… y se curó. Ahora le toca a Josep Maria revivirlo en diez semanas: cada decisión cuenta (y alguna trampa hay).</p>
+          <p>Un día le dijeron que habría que medicarle de por vida por el azúcar. Él se puso serio con la dieta y el ejercicio… y se curó. Ahora le toca a Josep Maria revivirlo en diez semanas: atrapa lo sano, haz ejercicio y esquiva los dulces (y alguna trampa hay).</p>
         </div>
         <div class="gym reveal">
           <div class="gym-fig">
@@ -556,7 +557,20 @@
             </div>
             <div><div class="stat-line"><span>💪 Musculatura</span><b id="muscTxt">10 %</b></div><div class="bar"><span id="muscBar" style="width:10%"></span></div></div>
             <div class="week-dots" id="weekDots"></div>
-            <div class="gym-q center" id="gymQ"></div>
+            <div class="gym-game">
+              <div class="gym-screen">
+                <canvas id="gymCanvas" aria-label="Minijuego: atrapa comida sana y ejercicio, esquiva los dulces"></canvas>
+                <div class="overlay" id="gymOverlay">
+                  <div>
+                    <h3 id="gymOvTitle">🏋️ Diez semanas para cambiarlo todo</h3>
+                    <p id="gymOvText">Mueve a Josep Maria (arrastra el dedo, mueve el ratón o usa ← →) y atrapa lo sano 🥦🍎🐟💧 y el ejercicio 🏋️👟🚴. ¡Esquiva los dulces y fritos 🍰🥤🍕! Si el azúcar baja de 100 y los músculos suben del 50 %, el médico te quita la receta.</p>
+                    <button class="btn olive" id="gymStart">💪 ¡A por ello!</button>
+                  </div>
+                </div>
+              </div>
+              <div class="gym-controls"><button class="btn olive" id="gLeft" aria-label="Izquierda">◀</button><button class="btn olive" id="gRight" aria-label="Derecha">▶</button></div>
+              <p class="gym-msg" id="gymMsg" aria-live="polite"></p>
+            </div>
           </div>
         </div>
       </div>
@@ -573,9 +587,13 @@
         <div class="baby reveal">
           <div class="nursery" id="nursery">
             <div class="scene">
-              <div class="cg" id="gpa"><div class="bubble" id="gpaBubble"></div><span class="face">👴</span><small>Josep Maria</small><div class="cool"><i></i></div></div>
+              <div class="cg" id="gpa"><span class="face">👴</span><small>Avi Josep Maria</small><div class="cool"><i></i></div></div>
               <div class="diana" id="diana"><span class="mood" id="mood">😊</span><span class="baby-face" id="babyFace">👶</span><div class="name">Diana</div></div>
-              <div class="cg" id="gma"><div class="bubble" id="gmaBubble"></div><span class="face">👵</span><small>Juana Mari</small><div class="cool"><i></i></div></div>
+              <div class="cg" id="gma"><span class="face">👵</span><small>Juana Mari</small><div class="cool"><i></i></div></div>
+            </div>
+            <div class="dialog" id="dialog" aria-live="polite">
+              <div class="dline" id="gpaLine"><span class="who">👴</span><span class="txt">Josep Maria está listo para ayudar.</span></div>
+              <div class="dline" id="gmaLine"><span class="who">👵</span><span class="txt">Juana Mari, también.</span></div>
             </div>
             <div class="needs" id="needs"></div>
             <div class="baby-hud">
@@ -586,7 +604,7 @@
             <div class="overlay" id="babyOverlay">
               <div>
                 <h3 id="babyOvTitle">👶 Cuidar a Diana</h3>
-                <p id="babyOvText">Pulsa la necesidad que se esté vaciando: si se pone roja, ¡es urgente! Josep Maria y Juana Mari se turnan (cada uno necesita un respiro tras cada tarea). En el ordenador también valen las teclas 1, 2, 3 y 4.</p>
+                <p id="babyOvText">Pulsa la necesidad que se esté vaciando: si se pone roja, ¡es urgente! Los abuelos se turnan (cada uno necesita un respiro tras cada tarea) y lo que dicen se queda escrito para que lo puedas leer con calma. En el ordenador también valen las teclas 1, 2, 3 y 4.</p>
                 <button class="btn" id="babyStart">🍼 ¡Empezar!</button>
               </div>
             </div>
@@ -619,7 +637,7 @@
           <p class="hand">¡Feliz cumpleaños, Josep Maria!</p>
           <p>Que este año venga cargado de buenos hallazgos, de pocos discursos de concejales y de muchos talleres con Juana Mari en Kuanum, con la furgoneta siempre bien cargada y sin ninguna carpeta voladora.</p>
           <p>Gracias por todo lo que haces y por cómo cuidas de los tuyos. Has demostrado que con constancia se consiguen cosas que parecían imposibles: te pusiste serio con la dieta y el ejercicio, te cuidaste, y eso nos hace muy felices.</p>
-          <p>Y ahora, que se acerca la etapa más bonita: Diana ya está a punto de llegar para ponerte a prueba como iaio. Seguro que lo harás como los 3 hijos que ya has criado: con cariño, con paciencia y con alguna historia romana de más.</p>
+          <p>Y ahora, que se acerca la etapa más bonita: Diana ya está a punto de llegar para ponerte a prueba como avi. Seguro que lo harás como los 3 hijos que ya has criado: con cariño, con paciencia y con alguna historia romana de más.</p>
           <p class="sign hand">Con todo el cariño de tu hija, tu yerno y toda la familia 🏺💛</p>
         </article>
         <div class="candle reveal"><button class="btn" id="blow">🎂 Soplar la vela</button></div>
@@ -636,7 +654,8 @@
     const cv = document.getElementById("confetti");
     const cx = cv.getContext("2d");
     let pieces = [], confettiRunning = false;
-    function sizeConfetti() { cv.width = innerWidth * devicePixelRatio; cv.height = innerHeight * devicePixelRatio; }
+    const DPR = Math.min(devicePixelRatio || 1, 1.5); // el confeti no necesita resolución retina
+    function sizeConfetti() { cv.width = innerWidth * DPR; cv.height = innerHeight * DPR; }
     sizeConfetti(); addEventListener("resize", sizeConfetti);
     function confetti(n = 140, x = innerWidth / 2, y = innerHeight / 3) {
       if (reduceMotion) return;
@@ -649,7 +668,7 @@
       if (!confettiRunning) { confettiRunning = true; requestAnimationFrame(tickConfetti); }
     }
     function tickConfetti() {
-      const d = devicePixelRatio;
+      const d = DPR;
       cx.clearRect(0, 0, cv.width, cv.height);
       pieces.forEach((p) => {
         p.vy += .25; p.vx *= .99; p.x += p.vx; p.y += p.vy; p.r += p.vr; p.life++;
@@ -669,7 +688,7 @@
       t.textContent = msg; t.classList.add("show");
       clearTimeout(toastTimer); toastTimer = setTimeout(() => t.classList.remove("show"), 3200);
     }
-    addEventListener("load", () => setTimeout(() => confetti(160), 400));
+    addEventListener("load", () => setTimeout(() => confetti(innerWidth < 700 ? 90 : 160), 400));
     // Bloquea un botón unos segundos tras terminar una partida, para no reiniciar sin querer
     function lockButton(btn, label, secs = 3) {
       btn.disabled = true;
@@ -867,7 +886,7 @@
         { t: "Parar la obra con un informe arqueológico", fx: [-2, -1, 2], out: "Ahora tienes enemigos y un muro romano precioso." },
         { t: "Negociar: documentar rápido y avanzar", fx: [-1, 1, 0], out: "Acuerdo imperfecto, pero el muro quedó bien registrado." },
         { t: "Mirar hacia otro lado", fx: [1, 1, -3], out: "El muro se ha ido a una escombrera. Tu reputación, también." } ] },
-      { who: "🎪 Kuanum", title: "La carpeta voladora", text: "Un empleado de Kuanum entra cojeando: se le ha caído encima una carpeta (de las del taller infantil) y pide la baja.", choices: [
+      { who: "🏺 Museo", title: "La carpeta voladora", text: "Un empleado del museo entra cojeando: se le ha caído encima una carpeta (de las del taller infantil) y pide la baja.", choices: [
         { t: "Darle la baja con todo el cariño", fx: [1, -2, 0], out: "Se fue a casa. Dicen que ya hace footing, pero oye…" },
         { t: "Pedirle que enseñe el moratón", fx: [-1, 1, -1], out: "No hay moratón. Hay una carpeta con gomets y mucha cara dura." },
         { t: "Ponerle a pegar gomets «sentado»", fx: [-1, 1, 0], out: "Pegó gomets a una velocidad de récord, sentadito y callado." } ] },
@@ -947,7 +966,7 @@
       function intro() {
         vals = { p: 5, c: 5, r: 5 }; idx = 0; paintStats(); paintCareer();
         scn.className = "scenario center";
-        scn.innerHTML = `<div class="big">📜</div><h3>Tu último trienio</h3><p>Eres Josep Maria. Entre políticos, empleados de Kuanum y vecinos con tapones, solo te separan diez situaciones de la jubilación. Cada decisión cambia tu paciencia, tu presupuesto y tu prestigio: ninguna puede llegar a cero.</p><div><button class="btn" id="retStart">🏖️ ¡Rumbo a la jubilación!</button></div>`;
+        scn.innerHTML = `<div class="big">📜</div><h3>Tu último trienio</h3><p>Eres Josep Maria. Entre políticos, empleados del museo y de Kuanum, y vecinos con tapones, solo te separan diez situaciones de la jubilación. Cada decisión cambia tu paciencia, tu presupuesto y tu prestigio: ninguna puede llegar a cero.</p><div><button class="btn" id="retStart">🏖️ ¡Rumbo a la jubilación!</button></div>`;
         document.getElementById("retStart").addEventListener("click", start);
       }
       function start() {
@@ -1179,34 +1198,36 @@
     /* =====================================================
        4. Operación «Cachas»
        ===================================================== */
-    // a = decisión sana, b = decisión que no lo es
-    const RONDAS = [
-      { k: "🍽️ Desayuno", q: "¿Con qué empiezas el día?", a: { e: "🥣", t: "Avena con frutos secos y café solo", m: "Energía que dura toda la mañana." }, b: { e: "🥐", t: "Cruasán y café con dos azucarillos", m: "Un subidón y, al rato, un bajón de los de caerse de sueño." } },
-      { k: "🏃 Ejercicio", q: "Después de comer…", a: { e: "🚶", t: "Paseo rápido de 45 minutos", m: "Un buen paseo después de comer es medicina." }, b: { e: "🛋️", t: "Siesta de dos horas con manta", m: "La siesta de 2 horas se convirtió en la de 4." } },
-      { k: "🍽️ Comida", q: "Es hora de comer…", a: { e: "🥗", t: "Ensalada con legumbres y pollo", m: "Fibra, proteína y cero remordimientos." }, b: { e: "🍔", t: "Hamburguesa con patatas", m: "Rica, sí. Pero el azúcar ha subido como la espuma." } },
-      { k: "🥤 Bebida", q: "Tienes sed…", a: { e: "💧", t: "Agua (con limón si te pones fino)", m: "Hidratación sin azúcar." }, b: { e: "🥤", t: "Refresco bien frío", m: "Doce cucharadas de azúcar camufladas en una lata." } },
-      { k: "🏃 Ejercicio", q: "Vives en un segundo piso…", a: { e: "🪜", t: "Subir por las escaleras", m: "Cada escalón suma. Los gemelos lo notan." }, b: { e: "🛗", t: "Coger el ascensor", m: "Es un segundo piso. Mejor no hablar de esto." } },
-      { k: "🍊 Merienda (¡con trampa!)", q: "Se te antoja algo…", a: { e: "🥜", t: "Un puñado de almendras", m: "Grasas buenas, proteína y saciedad." }, b: { e: "🧃", t: "Zumo «sin azúcares añadidos»", m: "Aunque sea natural, un zumo lleva mucho azúcar. Trampa." } },
-      { k: "🏃 Ejercicio", q: "Tienes la tarde libre…", a: { e: "🏋️", t: "Sesión de pesas en el gimnasio", m: "¡Se nota! Los bíceps empiezan a hablar." }, b: { e: "📺", t: "Maratón de series", m: "Cuatro temporadas y cero pasos." } },
-      { k: "🍽️ Cena", q: "Para cenar…", a: { e: "🐟", t: "Pescado a la plancha con verduras", m: "Ligera y completa, sin pesadez nocturna." }, b: { e: "🍕", t: "Pizza familiar (entera)", m: "Eso era para cuatro. Eras tú solo." } },
-      { k: "🍰 Postre", q: "Hay pastel de la inauguración…", a: { e: "🍎", t: "Una manzana", m: "Crujiente y sin culpa." }, b: { e: "🍰", t: "Un trozo de pastel (y otro)", m: "Los pasteles de inauguración son una trampa política." } },
-      { k: "🏃 Ejercicio", q: "Tienes que ir a por el pan…", a: { e: "🚴", t: "Ir en bici (por el camino largo)", m: "Una buena pedaleada de camino al horno." }, b: { e: "🚗", t: "Ir en coche, a 200 m", m: "Aparcar costó más que ir a pie." } },
-      { k: "🍊 Merienda (¡con trampa!)", q: "Buscas un tentempié sano…", a: { e: "🍊", t: "Una naranja entera", m: "Con su fibra, que ya viene de serie." }, b: { e: "🍫", t: "Barrita «fitness» con sirope", m: "«Fitness» en el envoltorio, azúcar en el interior." } },
-      { k: "🏃 Ejercicio", q: "Suena el despertador…", a: { e: "🧘", t: "Estiramientos y plancha", m: "Ahora sí: ¡columna de acero!" }, b: { e: "😴", t: "«Mañana empiezo»", m: "El mañana más vago de la historia." } },
-      { k: "🎩 Cena de gala", q: "Cena con políticos (hoy no te libras)…", a: { e: "🐟", t: "Solo pescado y ensalada, y paseo después", m: "Sobreviviste a la cena, al postre y al discurso." }, b: { e: "🍷", t: "Pan, vino, postre… y repetir", m: "Hubo tres brindis y un discurso de cuarenta minutos." } },
-    ];
+    // Minijuego: lo que cae (emoji -> qué dice el médico)
+    const GYM_MSG = {
+      "🍰": "Pastel de inauguración: la trampa política de siempre.", "🥐": "Un cruasán y, al rato, un bajón de los de caerse de sueño.",
+      "🍔": "Rica, sí. Pero el azúcar ha subido como la espuma.", "🥤": "Doce cucharadas de azúcar camufladas en una lata.",
+      "🍕": "Eso era para cuatro. Eras tú solo.", "🍫": "«Fitness» en el envoltorio, azúcar en el interior.",
+      "🧃": "Aunque sea natural, un zumo lleva mucho azúcar. Trampa.", "🍩": "Un donut: azúcar con agujero.",
+      "🥦": "Fibra y vitaminas: el brócoli nunca falla.", "🍎": "Crujiente y sin culpa.", "🥗": "Fibra, proteína y cero remordimientos.",
+      "🐟": "Pescado a la plancha: ligero y completo.", "🥜": "Grasas buenas, proteína y saciedad.", "💧": "Hidratación sin azúcar.",
+      "🍊": "Con su fibra, que ya viene de serie.", "🥕": "Una zanahoria: crujiente y a cero azúcar.",
+      "🏋️": "¡Se nota! Los bíceps empiezan a hablar.", "👟": "Un buen paseo rápido es medicina.", "🚴": "Pedaleada de las buenas.", "🧘": "Estiramientos: ¡columna de acero!",
+    };
     (() => {
-      const N = 10, G0 = 150, GMIN = 72;
-      const gq = document.getElementById("gymQ"), dots = document.getElementById("weekDots");
+      const W = 480, H = 420, DUR = 50, WEEKS = 10, G0 = 150, GMIN = 72;
+      const GOOD = ["🥦", "🍎", "🥗", "🐟", "🥜", "💧", "🍊", "🥕"], SPORT = ["🏋️", "👟", "🚴", "🧘"], BAD = ["🍰", "🥐", "🍔", "🥤", "🍕", "🍫", "🧃", "🍩"];
+      const THEME = { sky1: "#cfe7e8", sky2: "#eef7ef", floor: "#e9d8ae", floorLine: "#cbb47a", plate: "#fff", ring: "#2b2018", shirt0: "#8a9bb0", shirt1: "#e8643a", skin: "#e0ac86", legs: "#34425b", shoe: "#2b2018", hud: "#2b2018", hudBg: "rgba(255,255,255,.75)" };
+      const cvs = document.getElementById("gymCanvas"), c = cvs.getContext("2d");
+      cvs.width = W; cvs.height = H;
+      const overlay = document.getElementById("gymOverlay"), ovTitle = document.getElementById("gymOvTitle"), ovText = document.getElementById("gymOvText"), startBtn = document.getElementById("gymStart");
+      const gmsg = document.getElementById("gymMsg"), dots = document.getElementById("weekDots");
       const glucTxt = document.getElementById("glucTxt"), glucPin = document.getElementById("glucPin");
       const muscTxt = document.getElementById("muscTxt"), muscBar = document.getElementById("muscBar");
       const pill = document.getElementById("pill"), doc = document.getElementById("doc"), cap = document.getElementById("figCaption");
       const fx1 = document.getElementById("fx1"), fx2 = document.getElementById("fx2");
       const svgNS = "http://www.w3.org/2000/svg";
       const torso = document.getElementById("torso"), pecs = document.getElementById("pecs"), arms = document.getElementById("arms"), legs = document.getElementById("legs");
-      let g, m, shown = .1, rounds, idx, mistakes, busy;
+      const face = new Image(); face.src = "img/cara.jpg";
+      let g = G0, m = .1, shown = .1, state = "idle", time = 0, items = [], pops = [], spawnIn = 1, bad = 0, weekG = G0, lastWeek = 0, visible = true, last = 0;
+      let px = W / 2, tx = W / 2, dir = 0, cured = false;
 
-      // --- monigote: se dibuja según la musculatura m (0..1) ---
+      // --- monigote lateral: se dibuja según la musculatura m (0..1) ---
       const hex = (h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
       const mix = (a, b, t) => { const A = hex(a), B = hex(b); return "#" + A.map((v, i) => Math.round(lerp(v, B[i], t)).toString(16).padStart(2, "0")).join(""); };
       const mk = (tag, attrs) => { const e = document.createElementNS(svgNS, tag); Object.entries(attrs).forEach(([k, v]) => e.setAttribute(k, v)); return e; };
@@ -1224,10 +1245,10 @@
           const S = { x: d < 0 ? sx0 + 6 : sx1 - 6, y: 124 };
           const flex = clamp((t - .35) / .5, 0, 1);
           const E = { x: lerp(S.x + d * 6, S.x + d * (26 + t * 12), flex), y: lerp(168, 150, flex) };
-          const H = { x: lerp(S.x + d * 9, S.x + d * (30 + t * 10), flex), y: lerp(208, 112 - t * 8, flex) };
-          arms.appendChild(mk("polyline", { points: `${S.x},${S.y} ${E.x},${E.y} ${H.x},${H.y}`, fill: "none", stroke: sleeve, "stroke-width": aw, "stroke-linecap": "round", "stroke-linejoin": "round" }));
+          const Hd = { x: lerp(S.x + d * 9, S.x + d * (30 + t * 10), flex), y: lerp(208, 112 - t * 8, flex) };
+          arms.appendChild(mk("polyline", { points: `${S.x},${S.y} ${E.x},${E.y} ${Hd.x},${Hd.y}`, fill: "none", stroke: sleeve, "stroke-width": aw, "stroke-linecap": "round", "stroke-linejoin": "round" }));
           if (t > .45) arms.appendChild(mk("circle", { cx: (S.x + E.x) / 2 + d * 3, cy: (S.y + E.y) / 2 + 3, r: lerp(0, 17, (t - .45) / .55), fill: skin, stroke: "rgba(0,0,0,.15)" }));
-          arms.appendChild(mk("circle", { cx: H.x, cy: H.y, r: aw * .55, fill: skin }));
+          arms.appendChild(mk("circle", { cx: Hd.x, cy: Hd.y, r: aw * .55, fill: skin }));
         });
         legs.innerHTML = "";
         const lw = lerp(17, 28, t);
@@ -1246,63 +1267,140 @@
         cap.textContent = figCaption(m);
         requestAnimationFrame(ease);
         if (good !== undefined) { const f = good ? fx2 : fx1; f.classList.remove("show"); void f.offsetWidth; f.classList.add("show"); }
-        if (g <= 100) { pill.textContent = "💊 Receta en revisión…"; }
+        if (!cured) pill.textContent = g <= 100 ? "💊 Receta en revisión…" : "💊 Receta: de por vida";
       }
-      function intro() {
-        g = G0; m = .1; shown = .1; idx = 0; mistakes = 0;
-        dots.innerHTML = "<i></i>".repeat(N);
-        pill.textContent = "💊 Receta: de por vida"; pill.classList.remove("cured"); doc.textContent = "«Habrá que medicarle…»";
+
+      // --- juego ---
+      function reset() {
+        g = G0; m = .1; time = 0; items = []; pops = []; spawnIn = .8; bad = 0; weekG = G0; lastWeek = 0; cured = false;
+        px = tx = W / 2; dir = 0;
+        dots.innerHTML = "<i></i>".repeat(WEEKS);
+        pill.classList.remove("cured"); doc.textContent = "«Habrá que medicarle…»"; gmsg.textContent = "";
         paint();
-        gq.className = "gym-q center";
-        gq.innerHTML = `<div class="big">🏋️</div><h3>Diez semanas para cambiarlo todo</h3><p>Cada semana tomas una decisión: dos opciones, una sana y otra… tentadora (a veces disfrazada). Si el azúcar baja de 100 y los músculos suben, el médico te quitará la receta.</p><div><button class="btn olive" id="gymStart">💪 ¡A por ello!</button></div>`;
-        document.getElementById("gymStart").addEventListener("click", start);
       }
-      function start() {
-        g = G0; m = .1; idx = 0; mistakes = 0; rounds = shuffle(RONDAS).slice(0, N);
-        dots.innerHTML = "<i></i>".repeat(N);
-        pill.textContent = "💊 Receta: de por vida"; pill.classList.remove("cured"); doc.textContent = "«Habrá que medicarle…»";
-        paint(); ask();
+      function spawn() {
+        const r = Math.random(), kind = r < .38 ? "bad" : r < .86 ? "good" : "sport";
+        const list = kind === "bad" ? BAD : kind === "good" ? GOOD : SPORT;
+        const prog = time / DUR;
+        items.push({ x: rnd(34, W - 34), y: -30, vy: (100 + prog * 55) * rnd(.9, 1.2), e: pick(list), kind, rot: rnd(-.4, .4), vr: rnd(-1, 1) });
       }
-      function ask() {
-        const r = rounds[idx]; busy = false;
-        gq.className = "gym-q";
-        gq.innerHTML = `<span class="kind">Semana ${idx + 1} de ${N} · ${r.k}</span><h3>${r.q}</h3><div class="gym-opts"></div><div class="gym-msg"></div>`;
-        const box = gq.querySelector(".gym-opts");
-        shuffle([{ ...r.a, good: true }, { ...r.b, good: false }]).forEach((o) => {
-          const b = document.createElement("button");
-          b.className = "gopt"; b.innerHTML = `<span class="e">${o.e}</span><span>${o.t}</span>`;
-          b.addEventListener("click", () => choose(o, b));
-          box.appendChild(b);
-        });
+      function catchItem(it) {
+        let t;
+        if (it.kind === "good") { g = Math.max(GMIN, g - 4); m = clamp(m + .02, 0, 1); t = "−4 🩸"; }
+        else if (it.kind === "sport") { g = Math.max(GMIN, g - 6); m = clamp(m + .055, 0, 1); t = "💪 +5 %"; }
+        else { g += 10; m = clamp(m - .025, 0, 1); bad++; t = "+10 🩸"; }
+        pops.push({ x: it.x, y: it.y - 20, t, life: 0, bad: it.kind === "bad" });
+        gmsg.textContent = (it.kind === "bad" ? "⚠️ " : "✅ ") + (GYM_MSG[it.e] || "");
+        doc.textContent = it.kind === "bad" ? pick(["«Mmm… eso no.»", "«No me haga esa cara.»", "«Vamos a repasar…»"]) : pick(["«Muy bien, siga así.»", "«Esos números mejoran…»", "«¡Qué buen aspecto!»"]);
+        paint(it.kind !== "bad");
       }
-      function choose(o, btn) {
-        if (busy) return; busy = true;
-        gq.querySelectorAll(".gopt").forEach((x) => (x.disabled = true));
-        btn.classList.add(o.good ? "good" : "bad");
-        if (o.good) { g = Math.max(GMIN, g - 9); m = clamp(m + .1, 0, 1); }
-        else { g += 8; m = clamp(m - .04, 0, 1); mistakes++; }
-        dots.children[idx].classList.add(o.good ? "ok" : "bad");
-        gq.querySelector(".gym-msg").textContent = (o.good ? "✅ " : "⚠️ ") + o.m;
-        doc.textContent = o.good ? pick(["«Muy bien, siga así.»", "«Esos números mejoran…»", "«¡Qué buen aspecto!»"]) : pick(["«Mmm… eso no.»", "«No me haga esa cara.»", "«Vamos a repasar…»"]);
-        paint(o.good); idx++;
-        setTimeout(() => { if (idx >= N) finish(); else ask(); }, 1900);
-      }
-      function finish() {
+      function endGame() {
         const ok = g <= 100 && m >= .5;
-        gq.className = "gym-q center";
+        state = ok ? "won" : "lost";
         if (ok) {
-          pill.textContent = "💊 Receta anulada ✅"; pill.classList.add("cured"); doc.textContent = "«¡Tire la receta!»";
-          gq.innerHTML = `<div class="big">🏅</div><h3>${mistakes === 0 ? "¡Perfecto!" : "¡Alta médica!"}</h3><p>${mistakes === 0 ? "Diez semanas sin un solo fallo." : `Solo ${mistakes} ${mistakes === 1 ? "tropiezo" : "tropiezos"} en diez semanas.`} El azúcar baja a ${Math.round(g)} mg/dl, los bíceps están a tope y el médico quita la receta: dieta y ejercicio mandan. ¡Ejemplo para toda la familia!</p><div><button class="btn olive" id="gymAgain">🔁 Otra vez</button></div>`;
+          cured = true; pill.textContent = "💊 Receta anulada ✅"; pill.classList.add("cured"); doc.textContent = "«¡Tire la receta!»";
+          ovTitle.textContent = bad <= 2 ? "🏅 ¡Perfecto!" : "🏅 ¡Alta médica!";
+          ovText.textContent = `Solo ${bad} ${bad === 1 ? "tropiezo" : "tropiezos"} en diez semanas. El azúcar baja a ${Math.round(g)} mg/dl, los bíceps están a tope y el médico quita la receta: dieta y ejercicio mandan. ¡Ejemplo para toda la familia!`;
           confetti(260); toast("💪 ¡Receta anulada!");
         } else {
-          gq.innerHTML = `<div class="big">🩺</div><h3>Casi… el médico pide otra revisión</h3><p>Azúcar en ${Math.round(g)} mg/dl con ${mistakes} tropiezos. Otra ronda de dieta y ejercicio y lo conseguimos. ¡Tú puedes!</p><div><button class="btn olive" id="gymAgain">🔁 Otra vez</button></div>`;
+          ovTitle.textContent = "🩺 Casi… el médico pide otra revisión";
+          ovText.textContent = `Azúcar en ${Math.round(g)} mg/dl y musculatura al ${Math.round(m * 100)} % (${bad} ${bad === 1 ? "dulce" : "dulces"} de más). Otra ronda de dieta y ejercicio y lo conseguimos. ¡Tú puedes!`;
         }
-        const b = document.getElementById("gymAgain");
-        lockButton(b, "🔁 Otra vez");
-        b.addEventListener("click", () => { if (!b.disabled) start(); });
+        overlay.classList.remove("hidden"); lockButton(startBtn, "🔁 Otra vez");
       }
-      drawFigure(.1);
-      intro();
+      startBtn.addEventListener("click", () => {
+        if (startBtn.disabled) return;
+        if (state === "paused") { state = "playing"; last = performance.now(); }
+        else { reset(); state = "playing"; last = performance.now(); }
+        overlay.classList.add("hidden");
+      });
+      // controles: arrastrar / ratón, flechas y botones
+      const toLogical = (e) => { const r = cvs.getBoundingClientRect(); return clamp((e.clientX - r.left) / r.width * W, 30, W - 30); };
+      cvs.addEventListener("pointermove", (e) => { if (state === "playing") tx = toLogical(e); });
+      cvs.addEventListener("pointerdown", (e) => { if (state === "playing") tx = toLogical(e); });
+      addEventListener("keydown", (e) => {
+        if (state !== "playing" || !visible) return;
+        if (e.key === "ArrowLeft" || e.key === "a") { dir = -1; e.preventDefault(); }
+        if (e.key === "ArrowRight" || e.key === "d") { dir = 1; e.preventDefault(); }
+      });
+      addEventListener("keyup", (e) => { if (["ArrowLeft", "a", "ArrowRight", "d"].includes(e.key)) dir = 0; });
+      [["gLeft", -1], ["gRight", 1]].forEach(([id, d]) => {
+        const b = document.getElementById(id);
+        const on = (e) => { e.preventDefault(); dir = d; b.classList.add("held"); };
+        const off = () => { if (dir === d) dir = 0; b.classList.remove("held"); };
+        b.addEventListener("pointerdown", on);
+        ["pointerup", "pointercancel", "pointerleave"].forEach((ev) => b.addEventListener(ev, off));
+        b.addEventListener("contextmenu", (e) => e.preventDefault());
+      });
+
+      function update(dt) {
+        time += dt;
+        if (dir) { px += dir * 520 * dt; tx = px; }
+        else px += clamp(tx - px, -700 * dt, 700 * dt);
+        px = clamp(px, 30, W - 30);
+        spawnIn -= dt;
+        if (spawnIn <= 0) { spawn(); spawnIn = lerp(1.0, .62, time / DUR) * rnd(.8, 1.2); }
+        const catchY = H - 138;
+        items = items.filter((it) => {
+          it.y += it.vy * dt; it.rot += it.vr * dt;
+          if (it.y >= catchY && it.y < catchY + 60 && Math.abs(it.x - px) < 46) { catchItem(it); return false; }
+          return it.y < H - 30;
+        });
+        pops.forEach((p) => { p.life += dt; p.y -= 30 * dt; });
+        pops = pops.filter((p) => p.life < 1);
+        // semana nueva cada DUR/WEEKS segundos: el punto se pone verde si el azúcar no ha subido
+        const wk = Math.min(WEEKS, Math.floor(time / (DUR / WEEKS)));
+        while (lastWeek < wk) { dots.children[lastWeek].classList.add(g <= weekG ? "ok" : "bad"); weekG = g; lastWeek++; }
+        if (time >= DUR) endGame();
+      }
+
+      function render() {
+        const sky = c.createLinearGradient(0, 0, 0, H); sky.addColorStop(0, THEME.sky1); sky.addColorStop(1, THEME.sky2);
+        c.fillStyle = sky; c.fillRect(0, 0, W, H);
+        c.fillStyle = THEME.floor; c.fillRect(0, H - 40, W, 40);
+        c.fillStyle = THEME.floorLine; c.fillRect(0, H - 40, W, 3);
+        // objetos
+        c.textAlign = "center"; c.textBaseline = "middle"; c.font = "40px system-ui, 'Apple Color Emoji', 'Noto Color Emoji', sans-serif";
+        items.forEach((it) => { c.save(); c.translate(it.x, it.y); c.rotate(it.rot); c.fillText(it.e, 0, 0); c.restore(); });
+        // monigote con su cara: crece con la musculatura
+        const k = clamp(shown, 0, 1), bw = lerp(34, 62, k), top = H - 88;
+        c.fillStyle = THEME.legs; c.fillRect(px - 16, H - 50, 12, 14); c.fillRect(px + 4, H - 50, 12, 14);
+        c.fillStyle = THEME.shoe; c.beginPath(); c.ellipse(px - 11, H - 36, 11, 5, 0, 0, 7); c.ellipse(px + 11, H - 36, 11, 5, 0, 0, 7); c.fill();
+        c.fillStyle = mix(THEME.shirt0, THEME.shirt1, clamp(k * 1.4, 0, 1));
+        c.beginPath(); c.roundRect(px - bw / 2, top, bw, 42, 10); c.fill();
+        c.fillStyle = THEME.skin;
+        const ar = lerp(6, 11, k); c.beginPath(); c.arc(px - bw / 2 - 2, top + 16, ar, 0, 7); c.arc(px + bw / 2 + 2, top + 16, ar, 0, 7); c.fill();
+        // plato
+        c.fillStyle = THEME.plate; c.strokeStyle = THEME.ring; c.lineWidth = 3;
+        c.beginPath(); c.ellipse(px, top + 4, 44, 11, 0, 0, 7); c.fill(); c.stroke();
+        // cara
+        const fy = top - 28;
+        c.save(); c.beginPath(); c.arc(px, fy, 27, 0, 7); c.clip();
+        if (face.complete && face.naturalWidth) c.drawImage(face, px - 27, fy - 27, 54, 54); else { c.fillStyle = "#c9a07c"; c.fillRect(px - 27, fy - 27, 54, 54); }
+        c.restore();
+        c.strokeStyle = THEME.ring; c.lineWidth = 4; c.beginPath(); c.arc(px, fy, 27, 0, 7); c.stroke();
+        // textos flotantes
+        c.font = "800 20px Lora, Georgia, serif";
+        pops.forEach((p) => { c.globalAlpha = 1 - p.life; c.fillStyle = p.bad ? "#b3261e" : "#2f6b2f"; c.strokeStyle = "#fff"; c.lineWidth = 4; c.strokeText(p.t, p.x, p.y); c.fillText(p.t, p.x, p.y); });
+        c.globalAlpha = 1;
+        // marcador de semana y tiempo
+        const wk = Math.min(WEEKS, Math.floor(time / (DUR / WEEKS)) + 1);
+        c.fillStyle = THEME.hudBg; c.beginPath(); c.roundRect(10, 10, 150, 30, 10); c.fill();
+        c.fillStyle = THEME.hud; c.font = "700 16px Lora, Georgia, serif"; c.textAlign = "left";
+        c.fillText(state === "idle" ? "Semana 1 de 10" : `Semana ${wk} de ${WEEKS}`, 20, 26);
+        c.fillStyle = "rgba(0,0,0,.18)"; c.fillRect(0, 0, W, 5); c.fillStyle = "#d9a441"; c.fillRect(0, 0, W * clamp(time / DUR, 0, 1), 5);
+      }
+      function loop(t) {
+        requestAnimationFrame(loop);
+        if (state !== "playing") return;
+        if (!visible) { state = "paused"; ovTitle.textContent = "⏸️ En pausa"; ovText.textContent = "Has salido del gimnasio un momento. ¿Seguimos?"; startBtn.textContent = "▶️ Continuar"; overlay.classList.remove("hidden"); return; }
+        update(Math.min(.05, (t - last) / 1000)); last = t;
+        render();
+      }
+      face.onload = render;
+      new IntersectionObserver((e) => { visible = e[0].isIntersecting; }, { threshold: .25 }).observe(cvs);
+      drawFigure(.1); reset(); state = "idle"; render();
+      requestAnimationFrame(loop);
     })();
 
     /* =====================================================
@@ -1326,8 +1424,8 @@
       const babyFace = document.getElementById("babyFace"), moodEl = document.getElementById("mood");
       const happyTxt = document.getElementById("happyTxt"), happyBar = document.getElementById("happyBar"), timeTxt = document.getElementById("babyTime"), msg = document.getElementById("babyMsg");
       const overlay = document.getElementById("babyOverlay"), ovTitle = document.getElementById("babyOvTitle"), ovText = document.getElementById("babyOvText"), startBtn = document.getElementById("babyStart");
-      const cgs = { gpa: { el: document.getElementById("gpa"), bub: document.getElementById("gpaBubble"), until: 0, bt: 0 }, gma: { el: document.getElementById("gma"), bub: document.getElementById("gmaBubble"), until: 0, bt: 0 } };
-      const COOL = 1400;
+      const cgs = { gpa: { el: document.getElementById("gpa"), line: document.getElementById("gpaLine"), until: 0 }, gma: { el: document.getElementById("gma"), line: document.getElementById("gmaLine"), until: 0 } };
+      const COOL = 1200;
       const btns = {}, lv = {};
       NEEDS.forEach((n, i) => {
         const b = document.createElement("button");
@@ -1346,13 +1444,14 @@
         const boost = who === n.best ? 60 : 38;
         vals[n.k] = Math.min(100, vals[n.k] + boost);
         const cg = cgs[who]; cg.until = now + COOL; cg.el.classList.add("busy");
-        cg.bub.textContent = SAY[n.k][who]; cg.bub.classList.add("show");
-        clearTimeout(cg.bt); cg.bt = setTimeout(() => cg.bub.classList.remove("show"), 2100);
+        // el mensaje se queda escrito hasta que ese abuelo diga otra cosa
+        cg.line.querySelector(".txt").textContent = SAY[n.k][who];
+        cg.line.classList.remove("flash"); void cg.line.offsetWidth; cg.line.classList.add("flash");
         setTimeout(() => cg.el.classList.remove("busy"), COOL - 200);
         msg.textContent = who === n.best ? "¡Se nota la experiencia!" : "Mmm… no era lo suyo, pero ayuda.";
       }
       function begin() {
-        NEEDS.forEach((n) => { vals[n.k] = 78; rates[n.k] = rnd(5.5, 8.5); });
+        NEEDS.forEach((n) => { vals[n.k] = 85; rates[n.k] = rnd(3, 4.8); });
         happy = 70; left = TIME; last = performance.now(); state = "playing";
         diana.classList.remove("sleep", "cry"); babyFace.textContent = "👶";
         overlay.classList.add("hidden"); msg.textContent = "¡Atiende lo que se vacíe antes que lo demás!";
@@ -1385,7 +1484,7 @@
         if (!visible) { state = "paused"; ovTitle.textContent = "⏸️ En pausa"; ovText.textContent = "Diana espera (dormida, por ahora). ¿Seguimos?"; startBtn.textContent = "▶️ Continuar"; overlay.classList.remove("hidden"); return; }
         const dt = Math.min(.1, (t - last) / 1000); last = t;
         left -= dt;
-        const ramp = 1 + (TIME - left) / 70;
+        const ramp = 1 + (TIME - left) / 120;
         let low = 0;
         NEEDS.forEach((n) => {
           vals[n.k] = Math.max(0, vals[n.k] - rates[n.k] * ramp * dt);
